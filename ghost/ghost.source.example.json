@@ -1,0 +1,28 @@
+{
+  "passphrase": "choose a phrase",
+  "data": {
+    "banner": "you found it.",
+    "dossiers": [
+      {
+        "id": "example",
+        "name": "EXAMPLE",
+        "status": "building",
+        "line": "One line about a hidden project.",
+        "rows": [
+          [
+            "repo",
+            "private"
+          ],
+          [
+            "numbers",
+            "[[redacted text goes in double brackets]]"
+          ]
+        ]
+      }
+    ],
+    "ideas": [],
+    "research": [],
+    "graveyard": [],
+    "manifesto": "why."
+  }
+}

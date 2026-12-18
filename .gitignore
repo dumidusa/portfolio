@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+# the readable source of the hidden layer stays on your machine; only the encrypted blob is committed
+ghost/ghost.source.json
