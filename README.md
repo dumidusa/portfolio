@@ -1,5 +1,7 @@
 # dumidu@archbox
 
+**Live site: [dumidusa.vercel.app](https://dumidusa.vercel.app)**
+
 My portfolio, built with Next.js. When it opens, you pick one of two sides:
 
 - **Enter the shell**: a zsh-style terminal. It has pipes, `&&`, Tab completion, history and man pages, and it shows live GitHub data. Something is hidden in it too.
